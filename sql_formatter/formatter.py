@@ -32,7 +32,7 @@ class Formatter:
     
     for i in range(len(tokens)):
       token = tokens[i]
-      print(token)
+      #print(token)
 
       if token.type == TokenType.COMMENT:
         formatted = token.value
@@ -51,7 +51,7 @@ class Formatter:
       formatted_chunks.append(formatted)
     
     formatted_chunks.append('\n')
-    print(formatted_chunks)
+    #print(formatted_chunks)
     formatted_sql = "".join(formatted_chunks)
 
     formatted_sql = self.formatting_cleanup(formatted_sql)
